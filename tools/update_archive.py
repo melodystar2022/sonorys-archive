@@ -37,7 +37,8 @@ FULL_KW = ["كاملة", "كامل", "النسخة الكاملة", "نسخة ك
 
 def classify(dur, title, desc, tags, marker, overrides=None):
     """Returns (cls, score, doubtful): cls in {"shorts", "song"}, doubtful=True when the score sat between thresholds."""
-    text = (title + " " + (desc or "")[:300] + " " + " ".join(tags or [])).lower()
+    t = (title or "").lower()
+    text = t + " " + (desc or "")[:300] + " " + " ".join(tags or []).lower()
     score = 0.0
     if marker:
         score += 2
@@ -49,7 +50,9 @@ def classify(dur, title, desc, tags, marker, overrides=None):
         score += 0.5
     if any(k in text for k in SHORT_KW):
         score += 1
-    if any(k in text for k in FULL_KW):
+    # full-version keywords count only in the TITLE: shorts descriptions routinely say
+    # "الأغنية كاملة على القناة" (the full song is on the channel), which is a promo, not a claim about this clip
+    if any(k in t for k in FULL_KW):
         score -= 2
     if dur and dur > 180:
         score -= 10
