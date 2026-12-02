@@ -1,0 +1,4 @@
+{
+  "_readme": "Manual classification fixes for the SONORYS archive. Keys are YouTube video IDs, values are \"shorts\" or \"song\". tools/update_archive.py reads this file on every run and never overwrites it, so manual fixes survive every automatic archive update. The doubtful list in classification_report.json is what to review.",
+  "overrides": {}
+}
