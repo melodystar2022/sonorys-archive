@@ -1,0 +1,3715 @@
+{
+ "generated": "2026-12-02T10:03:56Z",
+ "total": 455,
+ "shorts": 272,
+ "songs": 183,
+ "doubtful": [
+  {
+   "id": "xt_0C1FdE1U",
+   "title": "يا القلم اكتب ع الورقة 💔 | أغاني الشوق #Shorts",
+   "dur": 50,
+   "class": "shorts",
+   "score": 1.5,
+   "doubtful": true
+  },
+  {
+   "id": "_RevDnvBWec",
+   "title": "يا سويح شطحني 🔥  ربوخ تونسي SONORYS 🇹🇳",
+   "dur": 27,
+   "class": "song",
+   "score": 1.5,
+   "doubtful": true
+  },
+  {
+   "id": "6OBl36HCUgA",
+   "title": "النسخة التي ينتظرها الجميع 🔥 يا لعماري",
+   "dur": 33,
+   "class": "song",
+   "score": 1.5,
+   "doubtful": true
+  },
+  {
+   "id": "QLjje5ZE4cI",
+   "title": "تراث تونسي أصيل 🇹🇳 | يما لسمر دوني #shorts",
+   "dur": 54,
+   "class": "shorts",
+   "score": 1.5,
+   "doubtful": true
+  },
+  {
+   "id": "agFKdioThEQ",
+   "title": "يما لسمر دوني 🇹🇳 | تراث تونسي بصوت وإحساس جديد #shorts",
+   "dur": 46,
+   "class": "shorts",
+   "score": 1.5,
+   "doubtful": true
+  },
+  {
+   "id": "XBAgJ7NZOBE",
+   "title": "يما لسمر دوني | أجمل أغنية من التراث التونسي 🔥 #shorts",
+   "dur": 46,
+   "class": "shorts",
+   "score": 1.5,
+   "doubtful": true
+  },
+  {
+   "id": "OeoY82isdT8",
+   "title": "🇪🇬 تامر حسني بالأجواء العالمية - ملكة جمال الكون (Melodic House Remix) 🎧",
+   "dur": 33,
+   "class": "song",
+   "score": 1.5,
+   "doubtful": true
+  },
+  {
+   "id": "5Qeov6yQ6QQ",
+   "title": "🔥 ملكة جمال الكون - أحلى drop سمعته بحياتي 🎧",
+   "dur": 35,
+   "class": "song",
+   "score": 1.5,
+   "doubtful": true
+  }
+ ],
+ "overrides_applied": [],
+ "videos": [
+  {
+   "id": "0tVbTx2cuMg",
+   "title": "آه يا الليلة 🔥 شمعة وفتيلة | مزود تونسي #shorts",
+   "dur": 25,
+   "class": "shorts",
+   "score": 5.5,
+   "doubtful": false
+  },
+  {
+   "id": "D-II8HXYATo",
+   "title": "Allah Allah Ya Baba 🎶 | Sidi Mansour 🇹🇳 #shorts",
+   "dur": 19,
+   "class": "shorts",
+   "score": 5.5,
+   "doubtful": false
+  },
+  {
+   "id": "lc5ozjLvbhI",
+   "title": "جاري يا حمّودة 🔥 التراث التونسي بستايل جديد | SONORYS #shorts",
+   "dur": 36,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "M0XNijr1kxs",
+   "title": "جاري يا حمّودة 💃🔥 الجو التونسي يشعل | SONORYS #Shorts",
+   "dur": 36,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "-_B_O4PsZ1Y",
+   "title": "جاري يا حمّودة 🇹🇳❤️ أغنية تونسية ما تتنساش | SONORYS #Shorts",
+   "dur": 36,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "C5Tw684vOXw",
+   "title": "متعدّي منّا هااااي 😂 ڨرطاس الحنّة 🇹🇳🔥 #Shorts",
+   "dur": 21,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "naDUo8yfG2Y",
+   "title": "جاري يا حمّودة 🇹🇳❤️ ريحة تونس في الغربة | SONORYS #shorts",
+   "dur": 27,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "id751W3Egsw",
+   "title": "جاري يا حمّودة 🔥 تسمعها وتعاودها! | SONORYS #shorts  #تيك_توك",
+   "dur": 36,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "Aq55t8Vkfxw",
+   "title": "تتحدّى روحك ما ترقصش على جاري يا حمّودة؟ 😂🔥 | SONORYS #shorts",
+   "dur": 27,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "uDcaNGj5Loc",
+   "title": "تعرف الغناية هاذي؟ 🎶 كي يضيق بيك الدهر يا مزيانة",
+   "dur": 30,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "VmDqbNt_U74",
+   "title": "كي يضيق بيك الدهر بنكهة الفلامنكو 🎸🔥 #Shorts",
+   "dur": 31,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "d9vd04-y4lE",
+   "title": "كشكوله مغسول مفوّح 😂🔥 ربوخ تونسي أصيل #Shorts",
+   "dur": 21,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "lswDZ85sHJI",
+   "title": "للتوانسة في الغربة 🇹🇳 كي تسمع الطرب التونسي ❤️ #Shorts",
+   "dur": 41,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "uTjDP0zMHtE",
+   "title": "وفوق البير هااااي 😂 متلحّف في جُبّة حرير 🇹🇳 #Shorts",
+   "dur": 21,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "vX45dE-zE98",
+   "title": "المقطع اللي يردّ الروح 😂🔥 متعدّي منّا هاااااي 🇹🇳 #Shorts",
+   "dur": 22,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "wNx1iSe7crg",
+   "title": "دِزْ على الخِيلة 🔥 سهرة كل ليلة | تراث تونسي بروح جديدة 🇹🇳 #Shorts",
+   "dur": 21,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "mpz_q-tvaxk",
+   "title": "نشالله يجيك نصيبك وتعيشي مرتاحة ❤️ | أغنية تونسية للأعراس",
+   "dur": 25,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "zpElboWJDKE",
+   "title": "حُسّادك يا حوتة 🔥 سمعو أصوات الزغروتة | أغنية تونسية للأعراس",
+   "dur": 33,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "s1pfmmoxfJU",
+   "title": "نشالله يجيك غزيّل 🥰 | حُوشِك يتزيّن وبيك تزيد الفرحة | أغنية تونسية",
+   "dur": 24,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "-3XBSvZ3iI0",
+   "title": ":الصراحة راحة 🍎 خدودك كيف التفاحة | أغنية تونسية",
+   "dur": 24,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "-QfmVsNx8K8",
+   "title": "آش بينا؟ الله الله 🇹🇳 | أغنية تونسية شعبية #shorts",
+   "dur": 23,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "Btxb0T20st8",
+   "title": "يا سلام على الجو 🔥 آه يا الليلة | #shorts",
+   "dur": 41,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "I09fDZgm1wk",
+   "title": "شمعة وفتيلة ❤️ أجمل مزود تونسي | #shorts",
+   "dur": 22,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "PPAhWG7s1_g",
+   "title": "Sidi Mansour 🇹🇳 | Allah Allah Ya Baba #shorts",
+   "dur": 18,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "ZDo7fOiV3mg",
+   "title": "Allah Allah Ya Baba + Zokra 🎺 | Folklore Tunisien #shorts",
+   "dur": 26,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "VHu4D1GxZz4",
+   "title": "راو العيدا ظلموني 💔 | يا بابا حمروني 🇹🇳 #shorts",
+   "dur": 36,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "G2iMw4WXMDU",
+   "title": "الأغنية الحدث 🤯 علي خلاقة دايرة #shorts",
+   "dur": 25,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "bKKI1rxDE1c",
+   "title": "لما الأغنية التونسية تفوت كل الحدود 😂🔥 #علي_خلاڨا_دايرة #viral",
+   "dur": 23,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "0ykPDBC_WkE",
+   "title": "🚨 عم المجال كله 🔥 محمود الليثي #تيك_توك",
+   "dur": 24,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "ZPZ1zctN1gE",
+   "title": "💃 الجمهور مولّع! عم المجال كله 🔥 محمود الليثي  #تيك_توك #اكسبلور",
+   "dur": 19,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "cpW2K4wTG5c",
+   "title": "😱 حفلة نار! عم المجال كله 🔥 محمود الليثي",
+   "dur": 17,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "rucEwKQWzqk",
+   "title": "🔥 عم المجال كله مولعة | محمود الليثي 🎤🔥",
+   "dur": 18,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "qvUAbUkh8aA",
+   "title": "\"في يوم وليلة\" للوردة الجزائرية.. سحر الأوركسترا الذي سيخطف قلبك! 🎻✨ (SONORYS Reimagined)",
+   "dur": 28,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "Q5HlhOMoDmc",
+   "title": "يا البنات بانا بانا 💃الريمكس اللي توقفت الحفلة 🔥 مزود تونسي #تونسي #جو #رقصة",
+   "dur": 18,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "_2xQCoLHlIw",
+   "title": "ربما تكون هذه ليلة القدر 🌙 دعاء يهز القلوب #shorts",
+   "dur": 31,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "9nBbneL8Rxg",
+   "title": "Close Your Eyes and Listen… Ya Nabi Salam Alayka ❤️ #Shorts",
+   "dur": 26,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "0zb8mOiE_LA",
+   "title": "Ya Muhammad ﷺ – Maher Zain Cover | Epic Arabic Remix 🕋🔥 #Shorts",
+   "dur": 40,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "4kJmkiiuivE",
+   "title": "يا خايفة مني؟ 😂 الردّ جا بـ«يا سمحة هيا» ❤️🇱🇾 SONORYS #Shorts",
+   "dur": 48,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "YQaTjJaY5S4",
+   "title": "كي يضيق بيك الدهر يا مزيانة ❤️🇹🇳 #Shorts",
+   "dur": 56,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "2w5sGaDH1YA",
+   "title": "كي يضيق بيك الدهر 🎻 نسخة سيمفونية مؤثرة ❤️ #Shorts",
+   "dur": 58,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "VyQp53iKqUg",
+   "title": "يا خايفة مني 🔥 تعالي! | يا غايرة مني 🇱🇾 SONORYS #Shorts",
+   "dur": 57,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "1oZ7U7WBXNY",
+   "title": "ناسك رحالة 🎶 — Sonorys | موسيقى تونسية #Shorts",
+   "dur": 25,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "-W4tSSGiEpQ",
+   "title": "ناسك رحالة — Sonorys | أغنية تونسية 🎵 #shorts",
+   "dur": 17,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "3awlX5G_JWs",
+   "title": "ناسك رحالة — Sonorys 🎶 | أغنية تونسية شعبية #Shorts",
+   "dur": 35,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "MvYGFc0sWMY",
+   "title": "يما لسمر دوني | Yamma Lasmar Douni 🇹🇳 #shorts",
+   "dur": 38,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "0iXY0Na9Crs",
+   "title": "💃 إيقاع فزاني يخطفك من أول ثانية | يا مازري #Shorts",
+   "dur": 38,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "iSfIg7t4THs",
+   "title": "قاسم الكافي ❤️ ليليري ياما ليليري يا | #Shorts",
+   "dur": 25,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "QD39BT-fhjo",
+   "title": "مكحول أنظاره 🔥 غناية تونسية خالدة #Shorts",
+   "dur": 21,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "NAImLUyuIro",
+   "title": "يا سويح شطحني 🔥 أقوى ربوخ تونسي 2026 #Shorts",
+   "dur": 23,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "Au3d2Y4MgR8",
+   "title": "روح من السوق عمار 🔥🇹🇳 | أقوى مزود تونسي | SONORYS #shorts",
+   "dur": 28,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "6qmBSooPFLo",
+   "title": "يا سويح شطحني 🔥 النسخة الطويلة تشعل الأعراس 🇹🇳 #Shorts",
+   "dur": 24,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "eCWUu1zCRqM",
+   "title": "آش بينا؟ 😍 طفل صغير عطاني بوسة في سوسة 🇹🇳 #Shorts",
+   "dur": 34,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "ShfpW8jywtw",
+   "title": "آش بينا؟ الله الله 🇹🇳 || #Shorts",
+   "dur": 25,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "myXfnTrpMWQ",
+   "title": "بابايا سيف ومدّيتُه ⚔️🔥 | بانا بانا #Shorts",
+   "dur": 22,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "GxE6ut3Rg8g",
+   "title": "يا البنات بانا بانا ❤️🔥 | Bana Bana #Shorts",
+   "dur": 15,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "XLalS4f8RjY",
+   "title": "رايس البحار يا بابا 🌊 | Folklore Tunisien #shorts",
+   "dur": 25,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "7o5Lf4RY1nE",
+   "title": "عدويا واش نتمنّاله 🔥 | يا البنات بانا بانا #Shorts",
+   "dur": 18,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "rKBk5Uxvpx8",
+   "title": "نصبر ونعدّي على جالُه 🔥 | بانا بانا #Shorts",
+   "dur": 23,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "61XednGws_k",
+   "title": "وحليل القايل في ولية 🔥 | يا البنات بانا بانا #Shorts",
+   "dur": 20,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "Or4SqqNebag",
+   "title": "وحليل القايل في ولية ❤️🔥 | بانا بانا #Shorts",
+   "dur": 27,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "McFvcA2sKO4",
+   "title": "عدويا واش نتمنّاله 😮🔥 | بانا بانا #Shorts",
+   "dur": 13,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "PqYtC7HSOwI",
+   "title": "يا البنات بانا بانا 💃🔥 | نصبر ونعدّي على جالُه #shorts",
+   "dur": 18,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "CR8whTKJpI0",
+   "title": "يا البنات بانا بانا 🔥 ترند تيك توك رقص تونسي جنون #shorts #dance #mezoued",
+   "dur": 96,
+   "class": "shorts",
+   "score": 3.0,
+   "doubtful": false
+  },
+  {
+   "id": "m5bgynbiWqc",
+   "title": "وعلى الحولي ياما ✨ | SONORYS #Shorts",
+   "dur": 36,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "83jHiUFYU1k",
+   "title": "وعلى الحولي ياما… لقطة تخطف العين 🎬 | SONORYS #Shorts",
+   "dur": 36,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "PBQ2O5y7cHM",
+   "title": "تسمع «وعلى الحولي ياما» وتكملها؟ 🎶 | SONORYS #Shorts",
+   "dur": 31,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "ww2MNB06WjE",
+   "title": "وعلى الحولي ياما 🌴 أجواء الواحة التونسية | SONORYS #shorts",
+   "dur": 26,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "fith5VsRM90",
+   "title": "مين يقدر يسمع ليندا ليندا وما يرقصش؟ 💃🔥 #Shorts",
+   "dur": 18,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "bv_r7akL-Fo",
+   "title": "مين يقدر يسمع ليندا ليندا وما يرقصش؟ 💃🔥 #Shorts",
+   "dur": 36,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "r9rRJuO6CZg",
+   "title": "ليندا ليندا يا ليندا ❤️💃 أغنية ما تتنساش! #shorts",
+   "dur": 28,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "nWO2rx3eZbk",
+   "title": "يا بوك نسمع فرح في حومتنا 🇹🇳 | مزود تونسي #Shorts",
+   "dur": 25,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "tJUXmIVV7Nk",
+   "title": "خلوهولي ريدي رفيق العمر 🎶 Tunisian Music #Shorts",
+   "dur": 23,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "l7HA2fv3zCk",
+   "title": "ليندا يا ليندا 😍 الحكاية الكل في عينيها! ❤️ #Shorts",
+   "dur": 32,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "s1DwpzbPsUc",
+   "title": "جاري يا حمّودة ❤️ تراث تونسي بروح جديدة | SONORYS",
+   "dur": 27,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "XRLofIkOavE",
+   "title": "خلوهولي ريدي 💍 رفيق العمر | مزود تونسي #Shorts",
+   "dur": 32,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "Au9YAdnvucA",
+   "title": "جاري يا حمّودة 🔥 نسخة تونسية عصرية | SONORYS #Shorts",
+   "dur": 36,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "La9OANCJSLQ",
+   "title": "من تونس لكل العالم العربي ❤️ ليندا ليندا! #Shorts",
+   "dur": 21,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "q2LQ75s-n34",
+   "title": "ليندا ليندا يا ليندا ❤️💃 أغنية ترجعلك الذكريات! #shorts",
+   "dur": 21,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "etJACBMQqCE",
+   "title": "يهبل 🔥 فزّاني تونسي مع Sofia Sadok 🇹🇳 #Shorts",
+   "dur": 26,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "pX7JKrzsPqc",
+   "title": "الليلة نسمع فرح في حومتنا 💔 | فزاني تونسي | SONORYS #shorts",
+   "dur": 33,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "CAvtEXJeOm4",
+   "title": "جاري يا حمّودة ❤️ تراث تونسي بروح جديدة | SONORYS",
+   "dur": 36,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "6sKX3YaYRrI",
+   "title": "الليلة نسمع فرح في حومتنا 💔 | فزاني تونسي | SONORYS #shorts",
+   "dur": 27,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "Biha35BLrtQ",
+   "title": "النسخة العصرية ولا التراثية؟ 🔥 جاري يا حمّودة",
+   "dur": 36,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "-FOPfq7sF7c",
+   "title": "يا القلم اكتب ع الورقة ❤️🎶 | SONORYS #Shorts",
+   "dur": 35,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "aUDJNI1NDDA",
+   "title": "جاري يا حمّودة 🔥 ستايل جديد وجو تونسي 🇹🇳",
+   "dur": 27,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "jlaq0_y2GfA",
+   "title": "🔥 براس جدودك ها فطومة × طلّي وزيد الطلّة 🎶",
+   "dur": 16,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "ODZwILI5RCU",
+   "title": "جاري يا حمّودة 😍🔥 تسمعها مرّة وتعاودها! | SONORYS #Shorts",
+   "dur": 36,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "yhNbbn8pmdM",
+   "title": "الفرح في الحومة والوجيعة في القلب 💔🇹🇳 #Shorts",
+   "dur": 24,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "240PfGPKDKE",
+   "title": "آش خصني كان ربي عطاني 💔 غناية تونسية أصيلة 🇹🇳 #Shorts",
+   "dur": 31,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "w4me047cv-U",
+   "title": "آش خصني كان ربي عطاني 🇹🇳 قصبة وتراث تونسي أصيل 🎶 #Shorts",
+   "dur": 34,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "KncLa1e3sgg",
+   "title": "كلمات توجع القلب 💔 آش خصني كان ربي عطاني | SONORYS #Shorts",
+   "dur": 31,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "--RlhW7c3bM",
+   "title": "آش خصني كان ربي عطاني 💔 وجيعة الزمان | #Shorts",
+   "dur": 34,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "zGcZf509OM8",
+   "title": "الليلة نسمع فرح في حومتنا 💔 | فزاني تونسي | SONORYS #Shorts",
+   "dur": 31,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "c_cgtn-TzQQ",
+   "title": "يا القلم اكتب ع الورقة 🎤❤️ | أجمل مقطع #Shorts",
+   "dur": 24,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "dp78TvRwXzM",
+   "title": "ريدي رفيق العمر ❤️ أغاني تونسية للأعراس 🇹🇳 #shorts",
+   "dur": 28,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "8TuDXJ4iR6M",
+   "title": "يا بو عكازين 🔥 حضرة صفاقسية 🇹🇳 #Shorts",
+   "dur": 18,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "fSwAAuLliN8",
+   "title": "خلوهولي ريدي رفيق العمر ❤️ | أغنية تونسية #Shorts",
+   "dur": 28,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "0-k6Ze5FMPI",
+   "title": "يا القلم اكتب ع الورقة 🔥🎶 | SONORYS #Shorts",
+   "dur": 30,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "W59sv_YYEn4",
+   "title": "داخل يُغزرلي… خارج يُغزرلي 👀🔥",
+   "dur": 21,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "QUvxrggn7HE",
+   "title": "دِزْ على الخِيلة 🔥🇹🇳",
+   "dur": 18,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "BA7eYcC4JSo",
+   "title": "دِزْ على الخِيلة 🔥 سهرة كل ليلة | أغنية تونسية تراثية بروح جديدة 🇹🇳",
+   "dur": 17,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "WgDnTOwS4uw",
+   "title": "نتربّج بيك يا للا ❤️ ونناديلك يا سوسو | مزود تونسي بدوي",
+   "dur": 36,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "VjjcgXmBJ3k",
+   "title": "براس جدودك يا فطومة هاني مريض طلّي ❤️‍🔥 | مزود تونسي بدوي",
+   "dur": 30,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "eJuzR7YH6GQ",
+   "title": "بين قلبي وإحساسي حكاية حب قديمة ❤️ | براس جدودك يا فطومة | مزود تونسي",
+   "dur": 28,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "Z8E4cKpzTQs",
+   "title": "طُلّي وزيد الطلّة هاتي فيدك ڨلّة | براس جدودك يا فطومة | مزود تونسي",
+   "dur": 30,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "3OdLZ7ZdUbw",
+   "title": "طُلّي وزيد الطلّة 🌴 هاتي فيدك ڨلّة | براس جدودك يا فطومة | مزود تونسي",
+   "dur": 17,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "oWgP-2wAx3k",
+   "title": "دق دق سبعتين 🔥 سبعة صفر مرتين | الأغنية كاملة على يوتيوب",
+   "dur": 36,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "xA5KT389i0g",
+   "title": "دق دق سبعتين 🔥 دق دق دق طاع!",
+   "dur": 22,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "MhmfjCc4gIk",
+   "title": "سبعة صفر مرتين 🔥 دق دق سبعتين | SONORYS",
+   "dur": 17,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "YYbNWA0ByTM",
+   "title": "العنوان:ربوخ تونسي 🔥 يا سعد بابا بوشيبة | أجواء أعراس تونسية #Shorts",
+   "dur": 32,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "nB-w2mjxR1c",
+   "title": "دق دق سبعتين 🎵 دق دق 77 | سبعة صفر مرتين",
+   "dur": 13,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "rSsJ1fnmkpc",
+   "title": "العنوان:يا سعد بابا بوشيبة | تراث تونسي 🇹🇳 مزود شعبي #Shorts",
+   "dur": 21,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "uL71DT-NjyM",
+   "title": "ياو وجهك زايد نورا يا زينة و سنفورة ✨ | أغنية تونسية للأعراس",
+   "dur": 28,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "6yIaocXAjRs",
+   "title": "Ya Saad Baba Bouchiba 🇹🇳 | Tunisian Mezoued & Rboukh #Shorts",
+   "dur": 33,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "iGfy3lvwtUg",
+   "title": "ناسك رحالة — Sonorys 🎵 | أغاني تونسية #Shorts",
+   "dur": 17,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "BcfcausJ1N4",
+   "title": "دق دق سبعتين 😍 هذا المقطع يعلق في الراس!",
+   "dur": 30,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "bxWWPBTfOi8",
+   "title": "كل واحد يطلب فاش عينه | والزوالي يقول هات",
+   "dur": 25,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "XoE6IUMhpHU",
+   "title": "العيلة عشرة والعرڨة ما تبطّلش | أغنية تونسية ساخرة",
+   "dur": 24,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "TidypUmy1ls",
+   "title": "العيلة عشرة عدد ايدينا | والطلبات ما تبطّلش",
+   "dur": 31,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "tw9TQIrc0m0",
+   "title": "دق دق 77 🔥 دق دق سبعتين | سبعة صفر مرتين",
+   "dur": 13,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "YRGJxhumiHI",
+   "title": "كل واحد يطلب فاش عينه | حكاية الزوالي مع العيلة",
+   "dur": 29,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "VG7qpqtMFac",
+   "title": "قد الخبزة قد المرقة | شنوة صاير مع الزوالي؟",
+   "dur": 30,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "xAKGEegg39A",
+   "title": "عد يالا جمعتين 😂🎒 المدارس قرّبين | SONORYS",
+   "dur": 28,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "bWwfO53Sknw",
+   "title": "وحدة تطلب في سورية ووحدة في سروال | وأنا ما عنديش المال",
+   "dur": 25,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "KOCOXzDXls0",
+   "title": "قد الخبزة قد المرقة | أغنية تونسية ساخرة عن الزوالي",
+   "dur": 13,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "vWsDSH1a_AE",
+   "title": "دق دق سبعتين 🔥 سبعة صفر مرتين | دق دق 77",
+   "dur": 7,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "Ulx0o1W5wGM",
+   "title": "عد يالا جمعتين 😂🎒 المدارس قرّبين!",
+   "dur": 35,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "WQ7Vv06sWsg",
+   "title": "🔥 يا مازري 🇹🇳 من أجمل أغاني التراث التونسي #Shorts",
+   "dur": 20,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "SAfcwMT8GbE",
+   "title": "إذا كنت تونسي أكيد تعرف هالغناية 🇹🇳 #Shorts",
+   "dur": 21,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "sypOac2Ly3w",
+   "title": "يا بوك نسمع فرح في حومتنا 🔥 | مصطفى الدلاجي | #Shorts",
+   "dur": 31,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "F9FvRcxpp2g",
+   "title": "لما تسمع الفرح... وقلبك مكسور 💔 | #Shorts",
+   "dur": 24,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "4ApEJr8bdPY",
+   "title": "هو ولا لا",
+   "dur": 19,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "KW_3HPnIxy0",
+   "title": "ربوخ تونسي 🔥 ليليري ياما ليليري يا | #Shorts",
+   "dur": 34,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "ZepwvDVJZw0",
+   "title": "هو ولا لا 🔥 ولا نشرب كاس دواء 🇹🇳 #Shorts",
+   "dur": 19,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "iUrXsmNy0a0",
+   "title": "الليلة نسمع فرح في حومتنا | يا بوك نسمع فرح في حومتنا | فزاني تونسي | SONORYS",
+   "dur": 27,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "SWkmBmD_XUA",
+   "title": "أجمل أغنية أعراس تونسية 💃 ليليري ياما | #Shorts",
+   "dur": 28,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "xtPizroWY50",
+   "title": "هو ولا لا... ولا نشرب كاس دواء 💔 | تراث تونسي #Shorts",
+   "dur": 18,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "OOxg4BlNLkw",
+   "title": "أجمل أغنية من التراث التونسي 🇹🇳❤️ #Shorts",
+   "dur": 23,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "_NjwI471ZC0",
+   "title": "أقوى كوبليه من الليلة نسمع فرح في حومتنا ❤️ | #Shorts",
+   "dur": 33,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "gh1w70279TE",
+   "title": "ولا نشرب كاس دواء 😢 أغنية تونسية خالدة #Shorts",
+   "dur": 21,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "vBYjbQN22D4",
+   "title": "هو ولا لا ❤️ من أجمل الأغاني التونسية #Shorts",
+   "dur": 21,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "B0s-5SKCCL8",
+   "title": "مكحول أنظاره ❤️ التراث التونسي بروح جديدة #Shorts",
+   "dur": 21,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "6MkhfCnYCtI",
+   "title": "هو ولا لا 🇹🇳 أغنية تونسية بصوت جديد | SONORYS #Shorts",
+   "dur": 19,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "giWObFCKd2Q",
+   "title": "كلمات تهز القلب 💔 هو ولا لا | #Shorts",
+   "dur": 18,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "gRgJT6PyXyY",
+   "title": "ليليري ياما ليليري يا 🔥 أشهر أغاني قاسم الكافي #Shorts",
+   "dur": 34,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "dseKu0vzaFQ",
+   "title": "😮 هل تعرف هذه الأغنية التونسية؟ | يا مازري #Shorts",
+   "dur": 39,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "iAGjnitE8Y8",
+   "title": "الليلة نسمع فرح في حومتنا 💔 | فزاني تونسي | #Shorts",
+   "dur": 25,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "7vBjORJciAg",
+   "title": "🍷 نسكر بالروج ونطيح ونموج 💃 #Shorts",
+   "dur": 25,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "gOu9pml8_rM",
+   "title": "جيبو الكيسان راني عطشان",
+   "dur": 25,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "5d2Fp_tNbvM",
+   "title": "نسكر بروج 🍷 | دوري دوري 🔥 #Shorts",
+   "dur": 25,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "TBZaG6oK-p8",
+   "title": "جيبو الكيسان راني عطشان 🍷 | ترند تونسي #Shorts",
+   "dur": 25,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "SQji1qFu8Iw",
+   "title": "نسكر بالروج و نطيح ونموج",
+   "dur": 28,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "USKulFTiEU8",
+   "title": "نسكر بروج 🍷 | دوري دوري 🔥 #Shorts",
+   "dur": 20,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "gKAAhZrYn3g",
+   "title": "يا سويح شطحني 🔥 أقوى ربوخ تونسي 2026",
+   "dur": 23,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "ASytTnq7sj4",
+   "title": "الغناية اللي تعرفها كل تونس 🇹🇳🔥 روح من السوق عمار #shorts",
+   "dur": 38,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "_uDKjN35pac",
+   "title": "جو العرس التونسي 🔥 روح من السوق عمار | مزود تونسي #shorts",
+   "dur": 35,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "WmftHL0QyLM",
+   "title": "يا سويح شطحني 🔥 أقوى ربوخ تونسي 2026 | SONORYS #Shorts",
+   "dur": 21,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "xKhfm2tlUdY",
+   "title": "يا سويح شطحني 🔥 النسخة اللي تشطح التوانسة 🇹🇳 #Shorts",
+   "dur": 28,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "VyT7y0Hn-fA",
+   "title": "يا سويح شطحني 🔥 الترند التونسي اللي شعل الأعراس 🇹🇳 #shorts",
+   "dur": 41,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "eoRRUHg4X60",
+   "title": "يا سويح شطحني 🔥 أقوى ترند تونسي 2026 💃🇹🇳 #shorts",
+   "dur": 41,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "fOqzasvMvnI",
+   "title": "خمسة والخميس علينا ❤️ | مزود تونسي #Shorts",
+   "dur": 31,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "tfhnL15wwTc",
+   "title": "يا سويح شطحني 🔥 ترند تونس 2026 | Ya Swayah Chatahni #Shorts",
+   "dur": 23,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "j5ZB9QK7pf8",
+   "title": "الله الله 🎶 | أجواء أعراس تونسية #Shorts",
+   "dur": 18,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "YaIntw-O90k",
+   "title": "الله الله ❤️ آش بينا؟ | أغنية تونسية شعبية | #Shorts",
+   "dur": 21,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "5WNaiiDNza8",
+   "title": "في نابل... طفلة زينة عسلها سايل 🍯❤️ #Shorts",
+   "dur": 28,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "Yq28K2A_Nrs",
+   "title": "يا سويح شطحني 🔥 | النسخة التي يبحث عنها الجميع 🇹🇳 #shorts",
+   "dur": 23,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "Stsctl0oNr0",
+   "title": "في المهدية ضحكتلي شوية ❤️🇹🇳 #Shorts",
+   "dur": 22,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "mcoHlOkZ868",
+   "title": "يا سويح شطحني | الجزء الأخير 🔥 #shorts",
+   "dur": 22,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "4fLY7jB-Oss",
+   "title": "🎶 آش بينا؟ الله الله... خمسة والخميس علينا 🇹🇳",
+   "dur": 21,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "U1Q18qCy4xo",
+   "title": "في المكنين... بهالعينين ❤️👀 #Shorts",
+   "dur": 23,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "tc-YtzygMzE",
+   "title": "يا سويح شطحني | أقوى كوبليه 🔥 #shorts",
+   "dur": 26,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "7upcdILjnrs",
+   "title": "الله الله ❤️ آش بينا؟ | أغنية تونسية شعبية | #Shorts",
+   "dur": 21,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "csYk_giDupM",
+   "title": "يا سويح شطحني 🔥 | Ya Swayah Chatahni #shorts",
+   "dur": 26,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "b-nxRPdpwtA",
+   "title": "الله الله ❤️ آش بينا؟ | أغنية تونسية شعبية | #Shorts",
+   "dur": 18,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "Svt7i7JhFT4",
+   "title": "في المنستير... طفلة زينة لابسة حرير ❤️ #Shorts",
+   "dur": 25,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "UmlIJrYGVZg",
+   "title": "في باجة طفل صغير عطاني دجاجة 😂🇹🇳 #Shorts",
+   "dur": 29,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "gVxu7eRCr84",
+   "title": "في جربة... قالت قلبي يموت عليك ❤️ #shorts",
+   "dur": 32,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "Y88S6vIRWuA",
+   "title": "في الترينو طفل صغير غمزلي بعينو 😉🚆 #Shorts",
+   "dur": 26,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "QYoKq5332ok",
+   "title": "عسلامة جيتي للا العروسة 🇹🇳💍 #Shorts",
+   "dur": 30,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "hR_Iku-GqXQ",
+   "title": "وزغرتي يا خالة وللا العروسة 🇹🇳🎉 #Shorts",
+   "dur": 30,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "zSbRQ0_bKAQ",
+   "title": "الدقة الشاوية الموزونة على قاعدة.. بوقة أخرى تدوّخ! 🥁🔥",
+   "dur": 25,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "7Qx2EjiACro",
+   "title": "سَلِّمْ على المتهومة بيا ❤️",
+   "dur": 21,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "I6FZDEso96g",
+   "title": "راهو ربي فالوجود 🙏 | لكبيدة وصّى",
+   "dur": 22,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "1iytIB4sr-k",
+   "title": "وزغرتي يا عمة وللا العروسة 🇹🇳💍 #Shorts",
+   "dur": 16,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "9HgQf7CTOHc",
+   "title": "يعاني في غصرات الموت 💔 | لكبيدة وصّى",
+   "dur": 23,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "vZhbU5EDlhE",
+   "title": "زيدو التعليلة وللا العروسة 🇹🇳🎉 #Shorts",
+   "dur": 23,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "OreMF0zX14c",
+   "title": "عسلامة جيتي للا العروسة 🇹🇳💍 #Shorts",
+   "dur": 30,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "EgxTkthPJSw",
+   "title": "حكمو عليه بخمس سنين 😢 | لكبيدة وصّى",
+   "dur": 27,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "eDy6BeQ-rlo",
+   "title": "قوللها مانيش لاباس 😔 | لكبيدة وصّى | تراث تونسي",
+   "dur": 26,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "X87wZhe01ps",
+   "title": "راكب النخلات يا بابا 🌴 | Sidi Mansour 🇹🇳 #shorts",
+   "dur": 14,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "MJfjWZekp1k",
+   "title": "خلاني في الحب نعاني 💔 #shorts",
+   "dur": 25,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "FYXxbjMsMxc",
+   "title": "🎺 Funk Blues Version de \"وين يبيعوا فيك\" 🔥",
+   "dur": 46,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "mInqVU6oiAY",
+   "title": "يا نور عياني ❤️ يا شاعر يزيك #shorts",
+   "dur": 30,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "g0FrQKG6Suk",
+   "title": "خندودة يا ڨد السروال ❤️ #shorts",
+   "dur": 22,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "mnsf0D8wwQs",
+   "title": "😳 \"وين يبيعوا فيك\" كما ما سمعتهاش قبل 🔥",
+   "dur": 20,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "bXI5_jL_x_k",
+   "title": "🎸 Quand \"وين يبيعوا فيك\" rencontre le Funk Blues 🔥",
+   "dur": 28,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "DFHpIfsNs9Y",
+   "title": "يا محلا ڨدها في اللحفة ❤️🔥 | ڨعدوها فوق الجحفة #shorts",
+   "dur": 23,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "Rw20NxUU21I",
+   "title": "يا مرحبا بأولاد سيدي 🇹🇳❤️ #shorts",
+   "dur": 14,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "JTIGHuv0XRI",
+   "title": "من أول نظرة درباني ❤️ زين بهجة البنات #shorts",
+   "dur": 18,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "BaSj0FFxTRk",
+   "title": "زيدو على العين 🔥 البنات الكل يحلمو بالنهار هذا ❤️",
+   "dur": 23,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "p4x7k0a3YPw",
+   "title": "يا بابا حمروني 🔥 جو المدينة العربية التونسية 🇹🇳",
+   "dur": 17,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "BqIes829Hb8",
+   "title": "إن شاء الله تكتبها وكل وحدة تاخذ صاحبها 🤲❤️",
+   "dur": 18,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "UjJmhaqjWG4",
+   "title": "جانا العيد أهو جانا العيد 🥁🔥 #shorts",
+   "dur": 31,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "cvs5nkk7cUU",
+   "title": "فولكلور تونسي 🇹🇳❤️ يا بابا حمروني",
+   "dur": 36,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "_prItTW88gU",
+   "title": "مرحب مرحب بالعيد 😍🎉 أقوى دخلة عيد #shorts",
+   "dur": 16,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "8smnAHNNJrI",
+   "title": "أهلاً أهلاً بالعيد 🎉 أحلى أغنية عيد باش تفرحكم ❤️ #shorts",
+   "dur": 21,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "xBNQ6yYS15U",
+   "title": "حاطة الحطة وطلعت تتصور.. هبلت الصالة بالزين والڨمرة! ✨💃",
+   "dur": 26,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "qgDh8yCKHG4",
+   "title": "دخلت للباروداخلة تدنسي .. واحد تقولّوا بونجور و لاخر مِنسي! 😂 قنبلة الأعراس",
+   "dur": 24,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "fHeTru7ptbI",
+   "title": "قالوا الناس إنك بايعني.. قلت شاري سيبه يبيعني! 🔥 الكلام ده ليك #shorts #sonorys",
+   "dur": 25,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "ynARaxTvGxo",
+   "title": "دوّر دوّر ع الزين منور 💃🔥 الغنية اللي تشعل أي عرس في تونس!",
+   "dur": 24,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "yQy-AJnHmlQ",
+   "title": "وحليل القايل في ولية.. يتحاسب وعيونه حيّة! 💔 الـ Drop هذا يرجّع العصب 🔥 #shorts #rbou5",
+   "dur": 11,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "G-LBOZYHR7s",
+   "title": "النسخة دي هتغير مفهومك عن أغاني أبو وديع! 🍷 الهيبة تتكلم #shorts #sonorys",
+   "dur": 27,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "aKqiP8hiSys",
+   "title": "لو نويت تنسى اللي فات.. النسخة دي هترجعلك أحلى ذكريات زمان! 💔 غناء أبو وديع #shorts",
+   "dur": 15,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "ozoE9xEVqp4",
+   "title": "ياليليري ✨ Cha3bi Tunisien Reimagined",
+   "dur": 15,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "0kPgJGOahyU",
+   "title": "ربوخ تونسي 🔥 يخليك ترقص",
+   "dur": 15,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "Ih9KTG-_Vo0",
+   "title": "مزود تونسي 🇹🇳 ياليليري يا ما",
+   "dur": 17,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "ubOU3DhZG4s",
+   "title": "ياليليري يا ما 🔥 ربوخ تونسي نار | SONORYS",
+   "dur": 16,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "Ms3URZgfvHE",
+   "title": "سميرة سعيد - قال إيه (Pop Dance Remix) | النسخة الراقصة 🔥💃",
+   "dur": 19,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "0GQXosG1Zoc",
+   "title": "DYSTINCT - YAMA (SONORYS Remix) 🔥 #Shorts #Yama #Dystinct #Remix2026",
+   "dur": 32,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "rqwQhVvmpWA",
+   "title": "أنا الغلطان - ريميكس يلمس القلب 💔 SONORYS Reimagined",
+   "dur": 21,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "SoXn7Mrc9gQ",
+   "title": "الريميكس اللي باش يقلب التيك توك 🔥 أنا الغلطان",
+   "dur": 25,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "z-n5u5U29vw",
+   "title": "عطشان للجو؟ 🥂 جيبو الكيسان ونطيح ونموج! 🕺🔥 #ربوخ #تونس",
+   "dur": 25,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "INjQMrd63lA",
+   "title": "أنا الغلطان ماشي إنتي (Slowed + Reverb) 🎧 حكاية أخرى!",
+   "dur": 23,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "kOUl8KHj1t4",
+   "title": "يا بنات بانا بانا 🔥  | SONORYS 🕺 ترند جديد يهزّك من أول ثانية",
+   "dur": 27,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "KO2tENnxqew",
+   "title": "KOTO MOTO 🔥 Pop Remix 2026 | الريمكس اللي الجميع ينتظره 🕺 #ترند_الآن",
+   "dur": 17,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "Bgtzq-X89So",
+   "title": "فزّاني \"دوري دوري\" بنظافة الـ Mastering العالمي 🔥🎧 #Mezoued #SONORYS",
+   "dur": 25,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "RGvmK6-N4QM",
+   "title": "أعز مقطع يحبوه التوانسة في السهرية! 🕺✨ جيبو الكيسان.. #Shorts #Tunisie",
+   "dur": 25,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "xewix_abueo",
+   "title": "جيبو الكيسان راني عطشان.. 🥂🥁 أقوى دخلة ربوخ فزاني 2026 #SONORYS",
+   "dur": 25,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "NBSw8cI6I3c",
+   "title": "نشوفها فالسهرية وتظلام عينيا.. 🍷🥁 أقوى فزّاني \"دوري دوري\" #sonorys",
+   "dur": 20,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "d2cyMRvHo3s",
+   "title": "خلاص توبة ماعاد نحب (توزيع ليبي نار 🔥) مجرودة 2026 #shorts #ليبيا",
+   "dur": 10,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "e5jVmKvhCWo",
+   "title": "Cheb Rezki - Ana El Ghalban (Rai Funk 2026) 🔥 الشاب رزقي - أنا الغلطان",
+   "dur": 21,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "Ur5U0Miamfc",
+   "title": "🔥 ريمكس \"قال إيه\" – سميرة سعيد | Arabic Pop Dance 2026 💃 EDM Remix",
+   "dur": 19,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "FOvhOzy8564",
+   "title": "هكذا نعيد إحياء التراث التونسي! 🎻🔥 #Remix2026 #SONORYS #Shorts",
+   "dur": 33,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "waQUUfoGJKc",
+   "title": "🔥 ريمكس \"قال إيه\" – سميرة سعيد | Pop Dance 2026 🔥 Arabic EDM Remix",
+   "dur": 15,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "bDQQD2t22Y8",
+   "title": "اشرب واحد شاي واكل بسبوسة ☕ بـ ريمكس عالمي! 🔥 #Shorts",
+   "dur": 18,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "B7LTzITtfGA",
+   "title": "KOTO MATO (Bass Boosted) - SONORYS 🚗💨 أشرب واحد شاي .. ولكن بالسيارة",
+   "dur": 19,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "M8PXNPsSL2E",
+   "title": "KOTO MOTO (Pop Remix) - SONORYS 🔥 أغنية كوتو موتو بشكلها الجديد",
+   "dur": 17,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "5rnBSOz9Qfg",
+   "title": "DYSTINCT - YAMA (SONORYS Remix) 🔥 #Shorts #Yama #Dystinct #remix2026",
+   "dur": 16,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "eOgnEiEjWZw",
+   "title": "💥 إيه رأيك تسمع قمرين بشكل عمره ما اتسمع قبل كده؟",
+   "dur": 31,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "rmOMRprAOMs",
+   "title": "قمرين عمرو دياب اللي انت عارفها، بس بمزاج تاني خالص – أسرع، أعلى، وأجدد.",
+   "dur": 37,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "0jAFyyDEQsM",
+   "title": "🚀 لما تسمع \"قمرين\" بشكل مختلف تماماً.. بتتغير كل حاجة!",
+   "dur": 34,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "4K_Dfms67HQ",
+   "title": "brou5 تونسي 🔥 مستحيل تقعد ساكت على الريتم هذا",
+   "dur": 26,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "yARASL-defQ",
+   "title": "الصوت هذا 🔥 cha3bi brou5 تونسي يهز البدن",
+   "dur": 23,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "NgqReaVwf38",
+   "title": "\"أنا مش طايقاك\" 🔥 أول Drop هيصدمك | مخصماك SONORYS",
+   "dur": 38,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "SNtSLHGh288",
+   "title": "آه يا الليلة 😳 لاحظت حاجة غريبة في البداية؟",
+   "dur": 17,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "khkFU5zFLnk",
+   "title": "🔥 \"أنا مش طايقاك\" بإحساس مختلف تماماً",
+   "dur": 17,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "W44s472vSTI",
+   "title": "\"أنا مش طايقاك\" 😈 أقوى إحساس + Drop مجنون | SONORYS",
+   "dur": 19,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "Hv30LccFw4M",
+   "title": "الإيقاع ده يخليك تتحرك غصب 🔥 مخصماك Dance Version",
+   "dur": 38,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "0Hs9JSszJkc",
+   "title": "\"إبعد عني أنا مش طايقاك\" 😈 النسخة دي نار 🔥",
+   "dur": 23,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "Lf7D6MD8upM",
+   "title": "مخاصماك 💔 بس بشكل راقص 🔥 مش هتتوقع الـ Drop",
+   "dur": 18,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "3eekIc55PWY",
+   "title": "النسخة هذه نار 🔥 Dernière Danse بالعربي",
+   "dur": 31,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "9iCEJkrNpNo",
+   "title": "حين يظهر النور… يتغير كل شيء ⚡",
+   "dur": 23,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "qB51o7sVZ8k",
+   "title": "💔 Dernière Danse بالعربي",
+   "dur": 29,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "del7sdAYs-Q",
+   "title": "هذا الإحساس لا يُوصف…",
+   "dur": 42,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "nv5AYSMETvs",
+   "title": "نور على نور… لحظة لا تُنسى 🔥",
+   "dur": 26,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "-qmP75p3naM",
+   "title": "من أول نظرة 😍 أحلى قرار Remix صعيدي 💃",
+   "dur": 19,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "acePHAHwOFs",
+   "title": "مكسرات – أحمد سعد | نسخة جديدة بإحساس مختلف 🎧 (SONORYS Reimagined)",
+   "dur": 30,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "1abmSCv32kE",
+   "title": "أنا مش بفكر 😈 أحلى قرار Remix صعيدي 🔥",
+   "dur": 16,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "oIX-fPEigaU",
+   "title": "أحلى قرار 🔥 Remix صعيدي | عمرو جابر 💃",
+   "dur": 15,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "AZMk00ymcmA",
+   "title": "هذي أجواء العيد اللي كل حد يتمناها 😳🎉 #عيد",
+   "dur": 14,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "RIdL6OTWao4",
+   "title": "مستحيل تشوف فرحة عيد كيما هكا 🔥💣 #Shorts",
+   "dur": 21,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "0e41ZrAPJNw",
+   "title": "اهلا اهلا بالعيد 🔥 أقوى رقص عيد 💣 #Shorts",
+   "dur": 21,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "YRiQoZNYA8g",
+   "title": "👉 أقوى نسخة يا نبي سلام عليك 😢 | إحساس لا يوصف 🔥",
+   "dur": 19,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "JepEhujkg6A",
+   "title": "Tala'al Badru Alayna 🌙 Arabic Nasheed",
+   "dur": 30,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "xA8pfgNsb3Q",
+   "title": "طلع البدر علينا 🌙 | أجمل نشيد إسلامي",
+   "dur": 28,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "qcWlQlArMIU",
+   "title": "Ya Nabi Salam Alayka 🌙 أجمل نشيد (SONORYS Reimagined)",
+   "dur": 24,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "3VYPr2t4nP0",
+   "title": "أول حب – مهى فتوني | لحظة رومانسية مؤثرة 💔 Awel Hob #Shorts",
+   "dur": 27,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "2O6096axqfc",
+   "title": "يا محمد ﷺ… النسخة العربية التي أبكتني 😢 | Maher Zain",
+   "dur": 31,
+   "class": "shorts",
+   "score": 2.5,
+   "doubtful": false
+  },
+  {
+   "id": "xt_0C1FdE1U",
+   "title": "يا القلم اكتب ع الورقة 💔 | أغاني الشوق #Shorts",
+   "dur": 50,
+   "class": "shorts",
+   "score": 1.5,
+   "doubtful": true
+  },
+  {
+   "id": "_RevDnvBWec",
+   "title": "يا سويح شطحني 🔥  ربوخ تونسي SONORYS 🇹🇳",
+   "dur": 27,
+   "class": "song",
+   "score": 1.5,
+   "doubtful": true
+  },
+  {
+   "id": "6OBl36HCUgA",
+   "title": "النسخة التي ينتظرها الجميع 🔥 يا لعماري",
+   "dur": 33,
+   "class": "song",
+   "score": 1.5,
+   "doubtful": true
+  },
+  {
+   "id": "QLjje5ZE4cI",
+   "title": "تراث تونسي أصيل 🇹🇳 | يما لسمر دوني #shorts",
+   "dur": 54,
+   "class": "shorts",
+   "score": 1.5,
+   "doubtful": true
+  },
+  {
+   "id": "agFKdioThEQ",
+   "title": "يما لسمر دوني 🇹🇳 | تراث تونسي بصوت وإحساس جديد #shorts",
+   "dur": 46,
+   "class": "shorts",
+   "score": 1.5,
+   "doubtful": true
+  },
+  {
+   "id": "XBAgJ7NZOBE",
+   "title": "يما لسمر دوني | أجمل أغنية من التراث التونسي 🔥 #shorts",
+   "dur": 46,
+   "class": "shorts",
+   "score": 1.5,
+   "doubtful": true
+  },
+  {
+   "id": "OeoY82isdT8",
+   "title": "🇪🇬 تامر حسني بالأجواء العالمية - ملكة جمال الكون (Melodic House Remix) 🎧",
+   "dur": 33,
+   "class": "song",
+   "score": 1.5,
+   "doubtful": true
+  },
+  {
+   "id": "5Qeov6yQ6QQ",
+   "title": "🔥 ملكة جمال الكون - أحلى drop سمعته بحياتي 🎧",
+   "dur": 35,
+   "class": "song",
+   "score": 1.5,
+   "doubtful": true
+  },
+  {
+   "id": "zIc-tSIvDuM",
+   "title": "مرض الهوى ڨَتالة… مرض الهوى زاد عليّا 🎶",
+   "dur": 44,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "QeWVYXxVQXo",
+   "title": "حتى الواد ما وقّفهاش 🐎 | مرض الهوى ڨَتالة",
+   "dur": 37,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "fDXUPUIXStQ",
+   "title": "قصة حب لم تكتمل.. شاهد الفيديو كاملاً #مرض_الهوى #حب #تصميم",
+   "dur": 41,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "CqnhekhYtHY",
+   "title": "والڨلب يبكي ما لڨاش رفيڨ 💔 | أمان أمان",
+   "dur": 39,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "J1coS1KUIqs",
+   "title": "وحدها في مترو تونس… والذكريات ما فارقتهاش 💔",
+   "dur": 30,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "kkZhhQLE6ls",
+   "title": "🔥 استنّى… كي تبدأ «خالة خالة رنّي يا» هكّا، صعيب تبقى ساكت! 🇹🇳💃",
+   "dur": 16,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "IkOABs8F2Is",
+   "title": "أمان أمان… 💔 | أغنية تونسية حزينة",
+   "dur": 34,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "XQhiFY5ImLA",
+   "title": "خالة خالة رنّي يا 🎶🔥",
+   "dur": 14,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "HmRh0Mewtm0",
+   "title": "🔥 قومي تحزّميلو يا الخالة…   الربوخ الصحيح! 🇹🇳💃",
+   "dur": 24,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "-_hhB_KXD6M",
+   "title": "🔥 ڨومي والبسيلو يا الخالة… وبعدها ڨومي وفوّحيلو! 🇹🇳💃",
+   "dur": 21,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "JZunR6fO-So",
+   "title": "🔥 قومي تحزّميلو يا الخالة… وهنا يبدأ الربوخ الصحيح! 🇹🇳💃",
+   "dur": 36,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "WC3LjLpLSoM",
+   "title": "خالة خالة رنّي يا 🇹🇳🔥التراث التونسي يرجع بروح جديدة.",
+   "dur": 36,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "8oHFQmUoFjU",
+   "title": "جاري يا حمّودة 💃🔥 هكّا يكون الجو التونسي | SONORYS",
+   "dur": 27,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "baQ5ARNmId8",
+   "title": "جاري يا حمّودة ❤️ تراث تونسي بروح جديدة | SONORYS",
+   "dur": 36,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "6jnuRys0vSY",
+   "title": "جاري يا حمّودة 🔥 النسخة التونسية العصرية | SONORYS",
+   "dur": 36,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "i8PrtISneSY",
+   "title": "يا سويح شطحني 🔥 ربوخ تونسي يهزّ البدن | SONORYS 🇹🇳",
+   "dur": 23,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "0WqNJLsxuOQ",
+   "title": "الطير اللي عشقته بطريقة ما سمعتهاش قبل.",
+   "dur": 33,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "0yG6oF5Gqbg",
+   "title": "والطير اللي عشقته رجعت بروح جديدة ❤️",
+   "dur": 24,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "93PS3qJqlTU",
+   "title": "الطير اللي عشقته — SONORYS Reimagined 🎧",
+   "dur": 22,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "wWBifmyN5VA",
+   "title": "🇹🇳 تراث تونسي… بروح 2026 🔥",
+   "dur": 11,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "uFfdjETdtBw",
+   "title": "الطير اللي عشقته 🕊️🔥",
+   "dur": 21,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "S0VP456S1AQ",
+   "title": "🕊️ الطير اللي عشقته… بروح تونسية جديدة 🔥",
+   "dur": 33,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "b3ChAuC7Hhw",
+   "title": "نجلاء التونسية - يا سوايح شطّحني 🔥🇹🇳 | ترند تونسي 2026",
+   "dur": 14,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "P6vRb7e-OeM",
+   "title": "لما ماما تبدأ تجهيزات المدرسة 😂😭",
+   "dur": 28,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "4cf552cbps8",
+   "title": "🎵 عد يالا جمعتين — SONORYS",
+   "dur": 25,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "e3L_VPiy5Qs",
+   "title": "هذا رقم أبو زيدان 📞🔥 يفرّج همّك يا إنسان | دق دق سبعتين",
+   "dur": 17,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "2PSul66Uvss",
+   "title": "تحفظ يا لعماري؟ 🇹🇳❤️",
+   "dur": 26,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "tZIkg1k6lvc",
+   "title": "يا لعماري 🔥 النسخة الجديدة 2026 | SONORYS",
+   "dur": 32,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "_KFCekkJrdE",
+   "title": "أقوى ربوخ تونسي 2026 🔥 يا لعماري",
+   "dur": 21,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "xePpttSX3a0",
+   "title": "🎵 هزّي الڨلّة ولفّي ❤️ أجمل مزود بدوي تونسي",
+   "dur": 17,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "w-LbDrfewYY",
+   "title": "طلّي وزيد الطلّة 🔥 النسخة التي يبحث عنها الجميع",
+   "dur": 20,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "B3rfHncZKKY",
+   "title": "🔥 مزود بدوي تونسي 2026 | براس جدودك يا فطومة × طلّي وزيد الطلّة",
+   "dur": 21,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "2HjVNqPkmfs",
+   "title": "🔥 شطحة ديناري على براس جدودك يا فطومة | النسخة الجديدة",
+   "dur": 27,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "BY3TvxCgi3c",
+   "title": "طلّي وزيد الطلّة 🔥 النسخة التي يبحث عنها الجميع 2",
+   "dur": 33,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "CNCh30GLev8",
+   "title": "اللّومّو 🔥 💃 شطيح تونسي نار 🔥",
+   "dur": 14,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "zLHjGRJG0e4",
+   "title": "اللّومّو 🔥 أكثر مقطع مطلوب",
+   "dur": 19,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "R5YMiW_oexM",
+   "title": "في سوسة ❤️ طفل صغير عطاني بوسة",
+   "dur": 25,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "ND6K5na9FmU",
+   "title": "آه يا ليلة ❤️ حفلة العيلة | مزود تونسي",
+   "dur": 22,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "qwRM8H9dSNc",
+   "title": "يا البنات بانا بانا 💃 شطيح تونسي نار 🔥",
+   "dur": 21,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "sS-t8kKadUY",
+   "title": "يا سويّح 🔥 أقوى ربوخ تونسي 2026 🇹🇳",
+   "dur": 26,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "uwbo3PzHRw8",
+   "title": "صب الرشراش - النسخة المهبولة اللي باش تزلزل الأعراس! 🔥",
+   "dur": 22,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "Bh-iAVB5B24",
+   "title": "النغمة التونسية اللي باش اطيّر النوم من عينيك! 🌧️💃",
+   "dur": 29,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "uvB2Jb2_vI8",
+   "title": "الأغنية التونسية اللي حيرت الناس 🔥",
+   "dur": 25,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "5wdvLmypOjU",
+   "title": "شوفو لمور مادار فيا..  \"راي\" يزلزل الأحاسيس! 💔 (SONORYS Reimagined)",
+   "dur": 29,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "hjnViLq3Me0",
+   "title": "عليكي عيون \"بشكل أوركسترالي\" مذهل.. لن تصدق الجمال! 🎻✨ (SONORYS Reimagined)",
+   "dur": 19,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "6QzaEVWLAz0",
+   "title": "DYSTINCT - YAMA (SONORYS Afro House Remix 2026) 🕺🔥 | ريمكس ياما -",
+   "dur": 16,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "vPxBtil2cK8",
+   "title": "قال إيه 🔥 اللحظة اللي هتخليك تعيد الفيديو!",
+   "dur": 18,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "r_fAYqkDARE",
+   "title": "نصبر ونعدي على جاله 🌙 توزيع عالمي بروح تونسية #BanaBana #sonorys",
+   "dur": 16,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "78FGnAuJbRA",
+   "title": "KOTO MOTO (Bass Boosted Remix) 🔊 سليم سالم بتوزيع سونوريس",
+   "dur": 17,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "l7wRBE0CFeA",
+   "title": "🔥 لما تقول \"أنا مش طايقاك\"... الإحساس ده مش عادي 😈",
+   "dur": 23,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "Njbt5HUFL8g",
+   "title": "شوفو لمور مادار فيا 💔 إحساس راي يوجع القلب",
+   "dur": 27,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "mL7R5hSlawY",
+   "title": "أنا مش طايقاك\" 🔥",
+   "dur": 28,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "noOaVMKsvII",
+   "title": "مستحيل تسمع هالإحساس وما تتأثرش 😳💔",
+   "dur": 27,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "r6EbI6kuHEQ",
+   "title": "WAKA WAKA Afro House 🔥 Wait For The Drop!",
+   "dur": 17,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "wRsJgC4ZRcI",
+   "title": "Nsi Nsi Remix 🔥 Cheb Khaled",
+   "dur": 26,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "mGbc8ivcat0",
+   "title": "هذا الصوت سيجعلك تبكي 😭 Ya Muhammad ﷺ عربي #islamic",
+   "dur": 26,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "0aG80Jj6dcw",
+   "title": "أول حب لكن بهذا الإحساس لم تسمعها من قبل ❤️",
+   "dur": 44,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "BnL0I0qdrc4",
+   "title": "في يوم وليلة 🎷 Arabic Jazz Cover",
+   "dur": 33,
+   "class": "song",
+   "score": 0.5,
+   "doubtful": false
+  },
+  {
+   "id": "0TCazGpExE0",
+   "title": "تمر الهندي يا حلوة 🌸 فلة ووردة وياسمينة | تراث تونسي بروح جديدة 🇹🇳 SONORYS",
+   "dur": 167,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "tas-ta7RiZY",
+   "title": "يا سمحة هيا 🔥 الأغنية اللي قلبت الترند رأسًا على عقب! 🇱🇾",
+   "dur": 129,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "ahG4XnWD2EE",
+   "title": "يا خايفة مني 🔥 يا غايرة مني | ريمكس التراث الليبي 2026 🇱🇾 SONORYS",
+   "dur": 161,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "02k5J7lIRKs",
+   "title": "هو ولا لا | ولا نشرب كاس دواء 🔥 مزود تونسي تراثي 2026 | SONORYS",
+   "dur": 162,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "HpVQSSYZDL0",
+   "title": "غريت بيا تبعتك 🔥 Gharrit Biya | SONORYS",
+   "dur": 170,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "B26xFzqfB8E",
+   "title": "غناية تونسية تبكيك من أول نغمة! 💔 أش خصني كان ربي عطاني",
+   "dur": 176,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "7MCY9rzxJFM",
+   "title": "يا أم العوينة الزرقاء | Yam El Aouina Ezzargua | غيطة تونسية تراثية 2026 | SONORYS",
+   "dur": 166,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "hTk_qcIoIq8",
+   "title": "يا الرايح وين مسافر | SONORYS | Modern Algerian Chaâbi يا الرايح",
+   "dur": 156,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "1ManVTBxzks",
+   "title": "الصراحة راحة – خدودك كيف التفاحة 🍎 | أغنية تونسية للأعراس",
+   "dur": 99,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "2inJpIQKuI4",
+   "title": "يا سعد بابا بوشيبة 🇹🇳 | مزود تونسي و ربوخ تونسي #Shorts",
+   "dur": 114,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "DtsQtqT6aZw",
+   "title": "عد يالا جمعتين | المدارس قرّبين 🎒😂 | SONORYS",
+   "dur": 123,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "9uP0coVMTtQ",
+   "title": "مكحول أنظاره ❤️ | التراث التونسي بروح جديدة 🔥 SONORYS",
+   "dur": 131,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "WPVTO4W1JrI",
+   "title": "آه يا الليلة 🔥 شمعة وفتيلة | مزود تونسي 2026 | SONORYS",
+   "dur": 176,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "VG4cy2fb45o",
+   "title": "ونحبّو ونعشق أمّو 🔥 اللومّو | ربوخ تونسي 2026 | SONORYS",
+   "dur": 171,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "qy2QMMp8Sh0",
+   "title": "شايب لا لا 🔥 ربوخ تونسي يشعل الأعراس 2026 | أغنية تونسية شعبية",
+   "dur": 152,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "DVWVj8A-VIQ",
+   "title": "سيدي منصور 🔥 الله الله يا بابا | تراث تونسي أصيل 🇹🇳 2026 | SONORYS",
+   "dur": 163,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "iv74xLMxB4s",
+   "title": "يا مرحبا بأولاد سيدي ❤️ من أجمل الأغاني التونسية",
+   "dur": 137,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "GfY5nY2Vd1k",
+   "title": "زيدو على العين 🔥 زيدو على العين زيدو | ربوخ تونسي 2026 | SONORYS",
+   "dur": 141,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "fHV8QXZpQ2w",
+   "title": "أهلاً أهلاً بالعيد مرحب مرحب بالعيد الأصلية (أجمل أغنية ترجعك لأيام زمان وذكريات الطفولة! 🎈🥺)",
+   "dur": 131,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "ZKbmTDIpzOU",
+   "title": "يا بو عكازين 🔥 حضرة صفاقسية | بوعكازين من أشهر الأغاني التونسية للأعراس 🇹🇳 | SONORYS",
+   "dur": 155,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "iUhO_k8lEYE",
+   "title": "جورج وسوف - لو نويت 🎷 عندما يلتقي الطرب العربي بالجاز | George Wassouf - Law Nwait 🎷 Arabic Jazz",
+   "dur": 129,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "CfzT_VtLo5Q",
+   "title": "Ya Muhammad ﷺ ❤️ Beautiful Islamic Nasheed | Maher Zain Inspired",
+   "dur": 146,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "sPBYOGC3qOU",
+   "title": "خلاص توبة ما عاد نحب 🔥 مجروحة ليبية قوية | جو أعراس نار 💃 2026",
+   "dur": 146,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "2GyKKrGJoCY",
+   "title": "أنا الغلطان ماش انتي 🔥 ريمكس تونسي 2026 | TikTok Trend | SONORYS",
+   "dur": 139,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "CVppyENVYF0",
+   "title": "سميرة سعيد - قال إيه بيهون عليك فراقي (Pop Dance Remix 2026) 💃🔥 | SONORYS",
+   "dur": 162,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "9Zn-EdS2gd0",
+   "title": "كوتو موتو - سليم سالم | KOTO MOTO Remix 2026 🔥 النسخة الراقصة | SONORYS",
+   "dur": 139,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "golvZFaytCA",
+   "title": "SONORYS - Enti Ya Chesmek | انتي يا شسمك (Original Mix) 2026 🎵🔥",
+   "dur": 112,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "rhFciX7g8Pg",
+   "title": "انتي يا شسمك؟ (نفخة) 🤨 أقوى Cover تونسي 🔥 #Shorts",
+   "dur": 112,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "7vbiHx2N05o",
+   "title": "YAMA - Afro House Remix | Sonorys (Dystinct Cover)",
+   "dur": 159,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "h8RmT2tQjSQ",
+   "title": "تامر حسني والشامي - ملكة جمال الكون (Melodic House Remix 2026) 🔥 | SONORYS",
+   "dur": 153,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "TuiMVTD0KWg",
+   "title": "يا البنات بانا بانا 🔥 ترند تيك توك 2026 | نصبر ونعدي على جاله 💃",
+   "dur": 110,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "PXRWao9YZ5g",
+   "title": "WAKA WAKA Afro House Remix 2026 🔥 The Energy is INSANE",
+   "dur": 174,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "2JHtkZ4cECc",
+   "title": "Dernière Danse Arabic Version 🔥 | صدمة الإحساس! نسخة عربية سينمائية تخطف الأنفاس 🎻",
+   "dur": 146,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "1dxwGfmd5zY",
+   "title": "نور على نور | Arabic Epic Cinematic Music (Spiritual & Emotional Instrumental) – SONORYS",
+   "dur": 177,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "etadudUfXUA",
+   "title": "مكسرات – أحمد سعد | نسخة راقصة بإحساس مختلف 🔥 | SONORYS Reimagined",
+   "dur": 121,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "b4JHmBIOUfc",
+   "title": "\"أهلا أهلا بالعيد… لكن بهذا الجنون لم تسمعها من قبل 🔥 | Eid Mahragan 2026\"",
+   "dur": 117,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "UJZIaoAD9ns",
+   "title": "Papaoutai Gospel Version 🔥 | Stromae Choir Cover | SONORYS",
+   "dur": 135,
+   "class": "song",
+   "score": 0.0,
+   "doubtful": false
+  },
+  {
+   "id": "F4kT6GkBXN4",
+   "title": "مرض الهوى ڨَتالة ❤️ | غناية ترجّعك لتونس",
+   "dur": 46,
+   "class": "song",
+   "score": -0.5,
+   "doubtful": false
+  },
+  {
+   "id": "vxxRdCX0lYY",
+   "title": "مرض الهوى ڨَتالة 🇹🇳 | غناء بدوي تونسي",
+   "dur": 46,
+   "class": "song",
+   "score": -0.5,
+   "doubtful": false
+  },
+  {
+   "id": "i_LzbkXYtew",
+   "title": "يا جاري رد النبا ❤️ ربوخ تونسي | SONORYS",
+   "dur": 104,
+   "class": "song",
+   "score": -1.0,
+   "doubtful": false
+  },
+  {
+   "id": "GrPo2H5vDsA",
+   "title": "الأيام بعدك ڨاسية ليّاعة 💔 | أمان أمان",
+   "dur": 62,
+   "class": "song",
+   "score": -1.5,
+   "doubtful": false
+  },
+  {
+   "id": "FdRkrdHnc7s",
+   "title": "🔥 يا سويح شطحني | غناية الأعراس اللي تعمل جو 🇹🇳 ربوخ تونسي 2026 | SONORYS",
+   "dur": 122,
+   "class": "song",
+   "score": -2.0,
+   "doubtful": false
+  },
+  {
+   "id": "JO3ouwQfxPs",
+   "title": "هو ولا لا 🔥 ولا نشرب كاس دواه | أغنية تونسية تراثية | SONORYS",
+   "dur": 164,
+   "class": "song",
+   "score": -2.0,
+   "doubtful": false
+  },
+  {
+   "id": "xtgvNKxQY2w",
+   "title": "يا سويح شطحني | Ya Swayah Chatahni | النسخة الكاملة 🔥 ربوخ تونسي 2026 | SONORYS",
+   "dur": 111,
+   "class": "song",
+   "score": -2.0,
+   "doubtful": false
+  },
+  {
+   "id": "2rPRX9aTacM",
+   "title": "يا بابا حمروني 🔥 نوّر سيدنا الباي | تراث تونسي | SONORYS",
+   "dur": 129,
+   "class": "song",
+   "score": -2.0,
+   "doubtful": false
+  },
+  {
+   "id": "lwtQYySbzKc",
+   "title": "علي خلاڨا دايرة 🔥 أغنية تونسية ترند | SONORYS",
+   "dur": 103,
+   "class": "song",
+   "score": -2.0,
+   "doubtful": false
+  },
+  {
+   "id": "ogW-jelOocw",
+   "title": "يا بنت بابا بانا بانا | النسخة الأصلية الكاملة | Ya Bnet Baba Bana Bana (Official Version)",
+   "dur": 167,
+   "class": "song",
+   "score": -2.0,
+   "doubtful": false
+  },
+  {
+   "id": "ZcxGhr_K40c",
+   "title": "🔥 عم المجال كله مولعة | محمود الليثي 2026 🎤 نسخة شعبي نار",
+   "dur": 146,
+   "class": "song",
+   "score": -2.0,
+   "doubtful": false
+  },
+  {
+   "id": "MtcovCJDh8E",
+   "title": "وأنا معاك مش بفكر – نسخة رقص 🔥 | Amr Gaber Cover 2026 | SONORYS 💃",
+   "dur": 151,
+   "class": "song",
+   "score": -2.0,
+   "doubtful": false
+  },
+  {
+   "id": "p3KjZG9g3Os",
+   "title": "أول حب – مهى فتوني | توزيع رومانسي جديد (Arabic Romantic Cover)",
+   "dur": 98,
+   "class": "song",
+   "score": -2.0,
+   "doubtful": false
+  },
+  {
+   "id": "SsLQdr9kXu0",
+   "title": "مرض الهوى ڨاتلني 💔 واش يداويني؟ | SONORYS",
+   "dur": 198,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "V-9AZkzhvFA",
+   "title": "مرض الهوى ڨتالة ڨتالة 🔥 | أغنية بدوية تونسية من تراث الكاف | SONORYS",
+   "dur": 281,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "_YK_vo_U8hg",
+   "title": "يهبل ❤️ | Sofia Sadok – صوفيا صادق | يا زين الحب والجمال",
+   "dur": 235,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "3TT8nxjVbuE",
+   "title": "يا نهار البارح يا ليل اليوم 🇹🇳 | مالوف تونسي من التراث | SONORYS",
+   "dur": 246,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "vGi72cEED0E",
+   "title": "قمر الغربة 🌙 | Qamar El Ghorba — لكل مغترب مشتاق لوطنه | SONORYS",
+   "dur": 208,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "v200aojXxWc",
+   "title": "بجاه الله يا حب اسمعني | غناية جربية من روح المحفل 🇹🇳",
+   "dur": 353,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "bklaAnXhwX0",
+   "title": "ليندا ليندا ❤️ Linda Linda | أغنية عربية للسهرة والفرحة | SONORYS",
+   "dur": 196,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "aX4aX2SYEmw",
+   "title": "سهرة مزود وربوخ 🇹🇳 | أجمل أغاني المزود التونسي والربوخ | SONORYS",
+   "dur": 422,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "kPf7dNgUV6c",
+   "title": "Ki Ydhi9 Bik Eddahr - كي يضيق بيك الدهر يا مزيانة | Flamenco",
+   "dur": 225,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "2BMRTUTsiyw",
+   "title": "صَيّادة – بنت العربان تتهادى | نسخة نسائية بتوزيع تونسي عصري",
+   "dur": 184,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "UqlJLNw4xmY",
+   "title": "لاموني اللي غاروا مني | الهادي الجويني | Lamouni Li Gharou Meni — SONORYS",
+   "dur": 197,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "naCsbITqqvg",
+   "title": "يا قلم اكتب ع الورقة | أغنية ليبية عاطفية ❤️ توزيع جديد 2026 | SONORYS",
+   "dur": 189,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "kwzRDr_Qvs0",
+   "title": "بجاه الله يا حُبّ اسمعني | أداء هادئ بروح المحفل الجربي🇹🇳",
+   "dur": 345,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "VDW9LzgviP8",
+   "title": "أمان أمان | الأيام بعدك قاسية لياعة 💔",
+   "dur": 215,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "MKKLEbxcKvM",
+   "title": "خَالِي بَدَّلْنِي | ربوخ تونسي 2026 🔥 | Mezwed Tounsi | SONORYS",
+   "dur": 193,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "iLrmAm_g1FA",
+   "title": "دِزْ على الخِيلة | سهرة كل ليلة 🔥 أغنية تونسية تراثية بروح جديدة 🇹🇳 | SONORYS",
+   "dur": 200,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "mB-QI-Sy12c",
+   "title": "بجاه الله يا حب اسمعني | Bjah Allah Ya Hob Esma3ni | المحفل الجربي 🇹🇳 | تراث جربة",
+   "dur": 353,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "wIqTNluJmkU",
+   "title": "الطير اللي عشقته | الطير اللي عشقتو | SONORYS",
+   "dur": 206,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "joCjdiRnZBk",
+   "title": "صبرت صبرت لالي يما لالي | Sbart Sbart | أغنية سطايفية تراثية | SONORYS",
+   "dur": 263,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "8hbhLdlQEBU",
+   "title": "خالة خالة رنّي يا 🔥 | ربوخ تونسي وأغاني أعراس تونسية 🇹🇳 | SONORYS",
+   "dur": 188,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "uI73RUMpJAk",
+   "title": "قصة الزوالي في تونس: أغنية تحكي كل شيء!",
+   "dur": 274,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "mAsq4XfdgCE",
+   "title": "الصراحة راحة – خدودك كيف التفاحة | أغنية تونسية للأفراح والأعراس",
+   "dur": 223,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "YR6Rbv8_Tec",
+   "title": "ربوخ تونسي × مزود تونسي 🔥 | كوكتال أغاني شعبية وأعراس تونسية 2026 | SONORYS",
+   "dur": 387,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "d9R8HiajypU",
+   "title": "ناسك رحالة | Nasek Rahala | يا للّة علاش | SONORYS",
+   "dur": 214,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "CJLGhKhBrfs",
+   "title": "قد الخبزة قد المرقة | أغنية تونسية ساخرة على الزوالي والعيلة | SONORYS",
+   "dur": 310,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "63AlyMy1n0E",
+   "title": "يا سعد بابا بوشيبة | مزود تونسي و ربوخ تونسي | أغاني أعراس تونسية | SONORYS",
+   "dur": 218,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "EMHPD727MrY",
+   "title": "يا لعماري يا جاري رد النبا | ربوخ تونسي 2026 🔥 SONORYS",
+   "dur": 215,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "IQMxVP5BhJI",
+   "title": "يا ماشية للشط عالكريطة | يا واكلة الدلاع والزميطة 🇹🇳 | التراث التونسي بروح جديدة | SONORYS",
+   "dur": 276,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "Ks0c1F1Ja4E",
+   "title": "يما لسمر دوني | Yamma Lasmar Douni | أغنية من التراث التونسي | SONORYS",
+   "dur": 196,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "ubRLF9ZmsAI",
+   "title": "لليري ياما - قاسم كافي | ربوخ تونسي 🔥 | SONORYS Lilliri Yama Lilliri Ya",
+   "dur": 213,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "d9l2uINO4hA",
+   "title": "الليلة نسمع فرح في حومتنا 🔥 | فزاني تونسي | SONORYS",
+   "dur": 247,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "V_ECBwDf6XI",
+   "title": "براس جدودك يا فطومة × طلّي وزيد الطلّة | مزود بدوي تونسي أصيل 2026 | SONORYS",
+   "dur": 214,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "cpZjl1hx9BQ",
+   "title": "يا مازري حل البيبان | مزود تونسي 🔥 تراث تونسي | SONORYS",
+   "dur": 202,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "v5UoK45JTx0",
+   "title": "كوكتال تونسي 🇹🇳 | يا سويّح × بانا بانا × آه يا ليلة × اللّومّو | أقوى مزود تونسي 2026 | SONORYS",
+   "dur": 252,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "6hfDFi15JPs",
+   "title": "آش بينا؟ الله الله 🔥 النسخة الثانية | ربوخ تونسي 2026",
+   "dur": 241,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "MfzXhVYwd5c",
+   "title": "آش بينا؟ الله الله | خمسة والخميس علينا | أغنية تونسية شعبية للأعراس والربوخ 🇹🇳 | SONORYS 2026",
+   "dur": 240,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "bHIuYaiQpZM",
+   "title": "عسلامة جيتي للا العروسة | أغاني الأعراس التونسية 🇹🇳",
+   "dur": 221,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "HPUySJ4h9P0",
+   "title": "يا بيّة يا جميلة يا للا 🇹🇳 | أغنية من التراث التونسي الأصيل | SONORYS",
+   "dur": 219,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "8QkD9dFLkRI",
+   "title": "وين يبيعوا فيك – فاطمة بوساحة 🇹🇳 | أغنية تونسية تراثية | SONORYS",
+   "dur": 244,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "7S9rtG3AzR0",
+   "title": "أول نظرة درباني – الهادي الجويني ❤️ | زين بهجة البنات 🇹🇳",
+   "dur": 245,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "nvCf0hExBtw",
+   "title": "يا البنات بانا بانا | Bana Bana | نصبر ونعدّي على جالُه 🔥 | SONORYS",
+   "dur": 227,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "sCqbfWHhZ5Y",
+   "title": "دوّر دور ع الزين منور 💃🔥 أقوى غناية تشطح وتعمل جو في أي عرس تونسي! | SONORYS",
+   "dur": 192,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "EUKM-YUlZj4",
+   "title": "صب الرشراش 🔥 ربوخ تونسي نار للأعراس | SAB ERRACHRACH 2026",
+   "dur": 200,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "uo990Rh4Xk4",
+   "title": "لليري يما لليريا 🔥 مزود تونسي 2026 | ربوخ تونسي | Ya Liliri Yamma | SONORYS",
+   "dur": 207,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "NSZH4-_NUh8",
+   "title": "عمرو دياب - قمرين (Afro House Remix 2026) 🔥 | Amr Diab Kamarain Remix",
+   "dur": 243,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "CJCu76pLeXs",
+   "title": "آه يا الليلة شمعة وفتيلة 🔥 ربوخ تونسي 2026 | مزود تونسي للأعراس | Ah Ya Lila Cham3a W Ftilla",
+   "dur": 207,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "yb_j_QZjO-8",
+   "title": "أنا مش طايقاك 💔 Cover 2026 | إحساس نار 🔥 (Mekhasmak - Nawal Reimagined)",
+   "dur": 212,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "34dMgCoWLaw",
+   "title": "يا نبي سلام عليك 🌙 | Nasheed Ramadan 2026 | Ya Nabi Salam Alayka |",
+   "dur": 184,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "02uW-YxEY9s",
+   "title": "🌙 في يوم وليلة – Bossa Nova | موسيقى عربية هادئة للاسترخاء | SONORYS",
+   "dur": 194,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "ZBuhAQw5L-4",
+   "title": "أحمد سعد - عليكي عيون (بطيء وأوركسترالي) 🎻 | Ahmed Saad - Aleky Eyoun (SONORYS Reimagined)",
+   "dur": 199,
+   "class": "song",
+   "score": -10.0,
+   "doubtful": false
+  },
+  {
+   "id": "-1ZYA3mtAzE",
+   "title": "صب الرشراش | SONORYS – الكليب الرسمي",
+   "dur": 242,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "zYnl5rc2JZ0",
+   "title": "وعلى الحولي ياما | SONORYS – Wa3la El Houli Yama (الكليب الرسمي)",
+   "dur": 192,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "jooEA2uva9k",
+   "title": "يا بو عكازين 🇹🇳 حضرة صفاقسية | من صفاقس للتوانسة في الغربة - SONORYS",
+   "dur": 194,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "tddrp-eIf0g",
+   "title": "كوكتال ربوخ تونسي 🔥 براس جدودك ها فطومة × خالي بدلني × اش بينا الله الله | SONORYS",
+   "dur": 581,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "XB_gpSD458s",
+   "title": "آش خصني كان ربي عطاني 💔 | النسخة الكاملة | قصبة تونسية حزينة | SONORYS",
+   "dur": 212,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "-cRF336GAjE",
+   "title": "أم القد طويلة صالحة ❤️ ربوخ تونسي | النسخة الكاملة 2026 - SONORYS",
+   "dur": 201,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "doa97JFFbDY",
+   "title": "قمر الغربة حمزة نمرة 🌙 | Qamar El Ghorba — SONORYS 2026",
+   "dur": 208,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "JQw9gXPOueg",
+   "title": "براس جدودك ها فطومة × طلّي وزيد الطلّة | الكليب الرسمي الجديد 🎬 مزود تونسي 2026 | SONORYS",
+   "dur": 214,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "C8Ila-U6WWk",
+   "title": "خالة خالة رنّي يا 🔥 | أقوى ربوخ تونسي 🇹🇳 | Official Music Video | SONORYS",
+   "dur": 191,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "jq6K6-Jf2I0",
+   "title": "جاري يا حمودة 🔥 الأغنية التونسية التي سحرت القلوب | توزيع جديد كامل | Jari Ya Hammouda | SONORYS",
+   "dur": 236,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "oVQJNzD-hso",
+   "title": "خلوهولي ريدي رفيق العمر | مزود تونسي",
+   "dur": 185,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "z4SvKLJ7mqM",
+   "title": "لا تفوتك النسخة الكاملة: دق دق سبعتين 🔥 حصرياً",
+   "dur": 202,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "75dIff2qLEQ",
+   "title": "ليليري ياما ليليري يا | رائعة قاسم الكافي 🔥 ربوخ تونسي | النسخة الكاملة | SONORYS",
+   "dur": 227,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "Rmqq3TJmA_A",
+   "title": "روح من السوق عمّار | Rawah Min Soug Ammar | مزود تونسي 🇹🇳 | SONORYS",
+   "dur": 183,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "6sX2PdOSJV4",
+   "title": "يا للا لكبيدة وصّى 💔 أغنية تونسية تراثية | مزود تونسي | SONORYS",
+   "dur": 240,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "loOKivUyzmY",
+   "title": "يا البنات بانا بانا 🔥 نصبر ونعدي على جاله | أغنية تونسية | SONORYS",
+   "dur": 204,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "Rig9yqQOLlE",
+   "title": "نسكر بالروج.. ونطيح ونموج! 🍷🕺 (دوري دوري - Reimagined) #SONORYS",
+   "dur": 238,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "rB2LMemSPq0",
+   "title": "شوفو لمور مادار فيا 💔 مستحيل تسمعها وما تتأثرش | Raï 2026",
+   "dur": 233,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "T1RVwTGqLic",
+   "title": "طلع البدر علينا 🌙 أجمل نشيد إسلامي مؤثر | Tala'a Al-Badru Alayna Nasheed",
+   "dur": 217,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "y8lprsb-CUw",
+   "title": "زينة - بابلون (نسخة عاطفية سينمائية) | Babylone - Zina (SONORYS Reimagined)",
+   "dur": 228,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  },
+  {
+   "id": "SfDqtbUOX00",
+   "title": "اتنسيت - مسلم (توزيع فانك خيالي) | Muslim - Etنسيت (SONORYS Funk Groove Remix)",
+   "dur": 208,
+   "class": "song",
+   "score": -12.0,
+   "doubtful": false
+  }
+ ]
+}
