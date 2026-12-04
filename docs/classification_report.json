@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-02T21:37:26Z",
- "total": 455,
- "shorts": 335,
- "songs": 120,
+ "generated": "2026-12-04T01:08:14Z",
+ "total": 457,
+ "shorts": 336,
+ "songs": 121,
  "doubtful": [
   {
    "id": "F4kT6GkBXN4",
@@ -221,6 +221,14 @@
    "dur": 18,
    "class": "shorts",
    "score": 5.5,
+   "doubtful": false
+  },
+  {
+   "id": "ulv58Aoe0kM",
+   "title": "طلّي وزيد الطلّة هاتي فيدك ڨلّة 🔥 | سعداوي تونسي #Shorts",
+   "dur": 30,
+   "class": "shorts",
+   "score": 4.5,
    "doubtful": false
   },
   {
@@ -3117,6 +3125,14 @@
    "dur": 167,
    "class": "song",
    "score": -2.0,
+   "doubtful": false
+  },
+  {
+   "id": "Ux-5zqiN_0I",
+   "title": "جيبولي خالي ما نموتشا ❤️ من أجمل أغاني التراث التونسي الأصيل 🇹🇳 | SONORYS",
+   "dur": 285,
+   "class": "song",
+   "score": -10.0,
    "doubtful": false
   },
   {
