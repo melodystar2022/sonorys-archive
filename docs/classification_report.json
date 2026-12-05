@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-04T14:54:21Z",
- "total": 457,
- "shorts": 336,
+ "generated": "2026-12-05T04:30:25Z",
+ "total": 458,
+ "shorts": 337,
  "songs": 121,
  "doubtful": [
   {
@@ -221,6 +221,14 @@
    "dur": 18,
    "class": "shorts",
    "score": 5.5,
+   "doubtful": false
+  },
+  {
+   "id": "WQTwAlfVIik",
+   "title": "براس جدودك ها فطومة هاني مريّض طلّي 🔥🇹🇳 #Shorts",
+   "dur": 17,
+   "class": "shorts",
+   "score": 4.5,
    "doubtful": false
   },
   {
@@ -3529,7 +3537,7 @@
   },
   {
    "id": "EUKM-YUlZj4",
-   "title": "صب الرشراش 🔥 ربوخ تونسي نار للأعراس | SAB ERRACHRACH 2026",
+   "title": "صب الرشراش 🔥 ربوخ نار للأعراس | SAB ERRACHRACH 2026",
    "dur": 200,
    "class": "song",
    "score": -10.0,
