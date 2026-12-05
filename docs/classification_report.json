@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-05T14:26:37Z",
- "total": 458,
- "shorts": 337,
- "songs": 121,
+ "generated": "2026-12-05T22:21:19Z",
+ "total": 460,
+ "shorts": 338,
+ "songs": 122,
  "doubtful": [
   {
    "id": "F4kT6GkBXN4",
@@ -221,6 +221,14 @@
    "dur": 18,
    "class": "shorts",
    "score": 5.5,
+   "doubtful": false
+  },
+  {
+   "id": "HNqztSmLgIM",
+   "title": "طلّي وانسى الخوف ❤️ براس جدودك يا فطومة | مزود بدوي #Shorts",
+   "dur": 32,
+   "class": "shorts",
+   "score": 4.5,
    "doubtful": false
   },
   {
@@ -3133,6 +3141,14 @@
    "dur": 167,
    "class": "song",
    "score": -2.0,
+   "doubtful": false
+  },
+  {
+   "id": "mZz00pjTRJ8",
+   "title": "كوكتال ربوخ تونسي وليبي 2026 🔥 مرض الهوى ڨتالة × يا خايفة مني × 6 أغاني | SONORYS",
+   "dur": 918,
+   "class": "song",
+   "score": -10.0,
    "doubtful": false
   },
   {
