@@ -139,7 +139,7 @@ def main():
     report_rows = []
     for i in range(0, len(ids), 50):
         chunk = ids[i:i + 50]
-        d = call(base, key, "/videos", {"part": "snippet,contentDetails,statistics", "id": ",".join(chunk), "maxResults": 50})
+        d = call(base, key, "/videos", {"part": "snippet,contentDetails,statistics,status", "id": ",".join(chunk), "maxResults": 50})
         for it in d.get("items", []):
             sn = it["snippet"]
             dur = parse_dur(it["contentDetails"].get("duration"))
@@ -156,9 +156,14 @@ def main():
                 ts = int(datetime.strptime(sn["publishedAt"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc).timestamp() * 1000)
             except Exception:
                 pass
-            videos.append({"id": it["id"], "t": sn.get("title", ""), "p": ts,
-                           "v": int(it.get("statistics", {}).get("viewCount", 0)), "d": dur,
-                           "s": 1 if cls == "shorts" else 0})
+            entry = {"id": it["id"], "t": sn.get("title", ""), "p": ts,
+                     "v": int(it.get("statistics", {}).get("viewCount", 0)), "d": dur,
+                     "s": 1 if cls == "shorts" else 0}
+            # Preserve the exact API boolean. Missing/invalid status stays unknown, never false by default.
+            made_for_kids = it.get("status", {}).get("madeForKids")
+            if isinstance(made_for_kids, bool):
+                entry["madeForKids"] = made_for_kids
+            videos.append(entry)
             report_rows.append({"id": it["id"], "title": sn.get("title", ""), "dur": dur, "class": cls,
                                 "score": score, "doubtful": doubtful})
         time.sleep(0.2)
