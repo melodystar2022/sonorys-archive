@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-12T08:47:55Z",
- "total": 468,
- "shorts": 344,
- "songs": 124,
+ "generated": "2026-12-13T01:14:57Z",
+ "total": 472,
+ "shorts": 347,
+ "songs": 125,
  "doubtful": [
   {
    "id": "F4kT6GkBXN4",
@@ -221,6 +221,14 @@
    "dur": 18,
    "class": "shorts",
    "score": 5.5,
+   "doubtful": false
+  },
+  {
+   "id": "2iQNvTXuQ90",
+   "title": "يا ناس هملت وعملت الرحلة 🇹🇳 غناية تونسية خالدة #Shorts",
+   "dur": 27,
+   "class": "shorts",
+   "score": 4.5,
    "doubtful": false
   },
   {
@@ -1904,6 +1912,22 @@
    "doubtful": false
   },
   {
+   "id": "vytUCScRMcM",
+   "title": "ريمكس بدوي تونسي 2026 🎶 مرض الهوى ڨتالة ڨتالة #Shorts",
+   "dur": 46,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
+   "id": "i_uRNj2ryFw",
+   "title": "من صغري نحوس البرور 💔 في الغربة عدّيت أيامي | SONORYS #Shorts",
+   "dur": 51,
+   "class": "shorts",
+   "score": 3.5,
+   "doubtful": false
+  },
+  {
    "id": "556mzGCjvb4",
    "title": "بدوي تونسي يهبل 🔥 مرض الهوى ڨتالة ڨتالة | تراث الكاف #Shorts",
    "dur": 46,
@@ -3197,6 +3221,14 @@
    "dur": 167,
    "class": "song",
    "score": -2.0,
+   "doubtful": false
+  },
+  {
+   "id": "PVApsZX5kTc",
+   "title": "عزيّز قلبك ما صابني 🔥 ربوخ تونسي على أصولو 🇹🇳 | SONORYS",
+   "dur": 237,
+   "class": "song",
+   "score": -10.0,
    "doubtful": false
   },
   {
