@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-13T14:32:36Z",
- "total": 473,
- "shorts": 348,
- "songs": 125,
+ "generated": "2026-12-14T05:42:52Z",
+ "total": 475,
+ "shorts": 349,
+ "songs": 126,
  "doubtful": [
   {
    "id": "F4kT6GkBXN4",
@@ -221,6 +221,14 @@
    "dur": 18,
    "class": "shorts",
    "score": 5.5,
+   "doubtful": false
+  },
+  {
+   "id": "nc-FCY8DdOI",
+   "title": "في طريقي عرضتني طفلة تشبه غصن البان ❤️ | أغاني تونسية #Shorts",
+   "dur": 45,
+   "class": "shorts",
+   "score": 4.5,
    "doubtful": false
   },
   {
@@ -3229,6 +3237,14 @@
    "dur": 167,
    "class": "song",
    "score": -2.0,
+   "doubtful": false
+  },
+  {
+   "id": "yZwqYEmJdQU",
+   "title": "كوكتال ربوخ تونسي 2026 🔥 أحلى أغاني الأعراس | عسلامة جيتي للا × الصراحة راحة × يا مازري | SONORYS",
+   "dur": 783,
+   "class": "song",
+   "score": -10.0,
    "doubtful": false
   },
   {
