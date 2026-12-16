@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16T09:52:18Z",
- "total": 480,
- "shorts": 354,
+ "generated": "2026-12-16T19:56:36Z",
+ "total": 481,
+ "shorts": 355,
  "songs": 126,
  "doubtful": [
   {
@@ -221,6 +221,14 @@
    "dur": 18,
    "class": "shorts",
    "score": 5.5,
+   "doubtful": false
+  },
+  {
+   "id": "qooYbDussyA",
+   "title": "براس جدودك يا فطومة 🔥 Bras Jdoudek Ya Fattouma #shorts",
+   "dur": 25,
+   "class": "shorts",
+   "score": 4.5,
    "doubtful": false
   },
   {
