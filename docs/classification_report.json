@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-18T13:58:02Z",
- "total": 482,
- "shorts": 356,
- "songs": 126,
+ "generated": "2026-12-18T18:58:42Z",
+ "total": 484,
+ "shorts": 357,
+ "songs": 127,
  "doubtful": [
   {
    "id": "F4kT6GkBXN4",
@@ -221,6 +221,14 @@
    "dur": 18,
    "class": "shorts",
    "score": 5.5,
+   "doubtful": false
+  },
+  {
+   "id": "9taQ8AxvfVI",
+   "title": "المدة ولّات سنين ❤️ براس جدودك يا فطومة | مزود تونسي #shorts",
+   "dur": 28,
+   "class": "shorts",
+   "score": 4.5,
    "doubtful": false
   },
   {
@@ -3293,6 +3301,14 @@
    "dur": 167,
    "class": "song",
    "score": -2.0,
+   "doubtful": false
+  },
+  {
+   "id": "TVdbCghxaQs",
+   "title": "ياللي بعدك ضيّع فكري ❤️ من روائع صليحة | SONORYS",
+   "dur": 266,
+   "class": "song",
+   "score": -10.0,
    "doubtful": false
   },
   {
