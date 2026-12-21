@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T09:10:50Z",
- "total": 486,
- "shorts": 359,
+ "generated": "2026-12-21T19:07:09Z",
+ "total": 488,
+ "shorts": 361,
  "songs": 127,
  "doubtful": [
   {
@@ -221,6 +221,14 @@
    "dur": 18,
    "class": "shorts",
    "score": 5.5,
+   "doubtful": false
+  },
+  {
+   "id": "3jirI1XIVIA",
+   "title": "ياللي بعدك ضيّع فكري ❤️ من روائع صليحة #Shorts",
+   "dur": 36,
+   "class": "shorts",
+   "score": 4.5,
    "doubtful": false
   },
   {
@@ -1965,6 +1973,14 @@
    "dur": 31,
    "class": "shorts",
    "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "gnUbgs9H614",
+   "title": "من أغنية تمر الهندي – SONORYS",
+   "dur": 28,
+   "class": "shorts",
+   "score": 3.5,
    "doubtful": false
   },
   {
