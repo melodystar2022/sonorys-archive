@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-27T17:24:38Z",
- "total": 500,
- "shorts": 371,
+ "generated": "2026-12-27T22:23:43Z",
+ "total": 501,
+ "shorts": 372,
  "songs": 129,
  "doubtful": [
   {
@@ -2013,6 +2013,14 @@
    "dur": 31,
    "class": "shorts",
    "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "zIgokIt3a24",
+   "title": "ياللي بعدك ضيّع فكري | Yalli Baadek Dhayaa Fekri #Shorts",
+   "dur": 55,
+   "class": "shorts",
+   "score": 3.5,
    "doubtful": false
   },
   {
