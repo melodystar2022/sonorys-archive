@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T15:22:23Z",
- "total": 505,
- "shorts": 376,
- "songs": 129,
+ "generated": "2026-12-31T21:54:07Z",
+ "total": 507,
+ "shorts": 377,
+ "songs": 130,
  "doubtful": [
   {
    "id": "F4kT6GkBXN4",
@@ -221,6 +221,14 @@
    "dur": 18,
    "class": "shorts",
    "score": 5.5,
+   "doubtful": false
+  },
+  {
+   "id": "BKE8Q1M_I54",
+   "title": "براس جدودك ها فطومة × طلّي وزيد الطلّة | ربوخ تونسي – SONORYS #Shorts",
+   "dur": 36,
+   "class": "shorts",
+   "score": 4.5,
    "doubtful": false
   },
   {
@@ -3469,6 +3477,14 @@
    "dur": 167,
    "class": "song",
    "score": -2.0,
+   "doubtful": false
+  },
+  {
+   "id": "LCqiNcFI0PU",
+   "title": "كوكتال ربوخ تونسي 2027 🔥 أقوى أغاني الأعراس والرقص | سهرة رأس السنة | SONORYS",
+   "dur": 1829,
+   "class": "song",
+   "score": -10.0,
    "doubtful": false
   },
   {
