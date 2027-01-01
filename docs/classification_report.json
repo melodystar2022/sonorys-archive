@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-01T11:15:49Z",
- "total": 507,
- "shorts": 377,
+ "generated": "2027-01-01T18:55:32Z",
+ "total": 509,
+ "shorts": 379,
  "songs": 130,
  "doubtful": [
   {
@@ -221,6 +221,22 @@
    "dur": 18,
    "class": "shorts",
    "score": 5.5,
+   "doubtful": false
+  },
+  {
+   "id": "cobryrVTrEc",
+   "title": "تراث الكاف بروح جديدة 🎶 مرض الهوى ڨتالة ڨتالة | أغاني تونسية #Shorts",
+   "dur": 44,
+   "class": "shorts",
+   "score": 4.5,
+   "doubtful": false
+  },
+  {
+   "id": "tPJ8gT4H2HM",
+   "title": "يا نهار البارح | ذاكرة الأيام – SONORYS #Shorts",
+   "dur": 29,
+   "class": "shorts",
+   "score": 4.5,
    "doubtful": false
   },
   {
